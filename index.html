@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio de Thiago Rodrigues</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+    <style>
+    body {
+        font-family: 'Roboto', sans-serif;
+        background: linear-gradient(to right, #7b0000, #1a0000);
+        margin: 0;
+        color: #fff;
+    }
+    header {
+        background-color: #a10000;
+        padding: 30px 20px;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+    header img {
+        width: 120px;
+        border-radius: 50%;
+        margin-bottom: 10px;
+        border: 3px solid #fff;
+    }
+    h1 {
+        margin: 10px 0 0;
+        font-size: 2.5rem;
+    }
+    main {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+    section {
+        margin-bottom: 40px;
+        background-color: rgba(255, 255, 255, 0.05);
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 0 10px rgba(255,0,0,0.3);
+    }
+    h2 {
+        border-bottom: 2px solid #ff4b4b;
+        padding-bottom: 5px;
+        margin-bottom: 15px;
+        font-size: 1.8rem;
+    }
+    .projeto {
+        background: rgba(255, 255, 255, 0.07);
+        border: 1px solid #ff0000;
+        border-radius: 12px;
+        padding: 15px;
+        margin-bottom: 20px;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .projeto:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 15px rgba(255,0,0,0.5);
+    }
+    .projeto img {
+        max-width: 100%;
+        border-radius: 8px;
+        margin-bottom: 10px;
+    }
+    a {
+        color: #ff4b4b;
+        text-decoration: none;
+    }
+    a:hover {
+        color: #ffffff;
+        text-shadow: 0 0 5px red;
+    }
+    footer {
+        text-align: center;
+        padding: 15px;
+        background-color: #5c0000;
+        color: #fff;
+        border-top: 2px solid #ff4b4b;
+        margin-top: 40px;
+    }
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+}
+.projects a img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.projects a img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+}
+
+.skill {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 10px 0;
+    font-size: 1.2rem;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+.skill img {
+    width: 40px;
+    height: auto;
+}
+</style>
+
+<!-- Accessibility Widget (início) -->
+<style id="acc-widget-style">
+  #accessibility-widget{position:fixed;right:24px;bottom:24px;z-index:9999;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,'Noto Sans','Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol';}
+  #accessibility-widget .acc-fab{width:52px;height:52px;border:none;border-radius:9999px;background:#111827;color:#fff;font-weight:700;font-size:18px;cursor:pointer;box-shadow:0 10px 15px rgba(0,0,0,.1),0 4px 6px rgba(0,0,0,.1);display:flex;align-items:center;justify-content:center;transition:transform .15s ease,box-shadow .15s ease,background .2s ease;}
+  #accessibility-widget .acc-fab:hover{transform:translateY(-1px);box-shadow:0 14px 20px rgba(0,0,0,.12),0 6px 10px rgba(0,0,0,.12);background:#0f172a;}
+  #accessibility-widget .acc-panel{position:absolute;right:0;bottom:60px;background:#ffffff;border-radius:14px;padding:8px;box-shadow:0 10px 20px rgba(0,0,0,.12),0 4px 8px rgba(0,0,0,.08);display:flex;gap:8px;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s ease,transform .18s ease,visibility .18s ease;}
+  #accessibility-widget:hover .acc-panel,#accessibility-widget:focus-within .acc-panel{opacity:1;visibility:visible;transform:translateY(0);}
+  #accessibility-widget .acc-ctrl{min-width:46px;height:40px;border-radius:10px;border:1px solid #e5e7eb;background:#f9fafb;color:#111827;font-weight:700;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0 10px;transition:background .15s ease,border-color .15s ease,transform .1s ease;}
+  #accessibility-widget .acc-ctrl:hover{background:#f3f4f6;border-color:#d1d5db;}
+  #accessibility-widget .acc-ctrl:active{transform:scale(.98);}
+  #accessibility-widget .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;}
+</style>
+<!-- Accessibility Widget (fim) -->
+
+<style id="acc-widget-overrides">
+  #accessibility-widget {
+    top: 50% !important;
+    right: 0 !important;
+    bottom: auto !important;
+    transform: translateY(-50%) !important;
+  }
+  #accessibility-widget .acc-fab {
+    width: auto !important;
+    height: 48px !important;
+    padding: 12px 16px !important;
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+    border-radius: 12px 0 0 12px !important;
+    background: #0044cc !important; /* azul forte */
+    color: #fff !important;
+    border: 3px solid #66b3ff !important; /* azul claro */
+  }
+  #accessibility-widget .acc-fab:hover {
+    background: #66b3ff !important;
+    color: #002266 !important;
+  }
+  #accessibility-widget .acc-panel {
+    right: 100% !important;
+    left: auto !important;
+    bottom: auto !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    margin-right: 10px !important;
+  }
+</style>
+
+
+
+</head>
+<body>
+    <header>
+        <img src="imagens/avatar.png" alt="thiago">
+        <h1 style="font-size: 3em;">Thiago Rodrigues</h1>
+        <p>
+Sou Thiago Rodrigues, um jovem apaixonado por tecnologia e criatividade. Desde que descobri o mundo da programação,
+me encontrei em um universo onde posso transformar ideias em realidade. Através do p5.js, aprendi a dar vida a projetos
+interativos e visuais que misturam arte e lógica de forma única. Programar me permite explorar possibilidades infinitas,
+resolver problemas de forma criativa e sempre aprender algo novo. Cada linha de código é uma aventura, e estou empolgado
+para continuar essa jornada incrível no mundo do desenvolvimento!
+</p>
+    </header>
+    <main>
+        <section class="projects"><h2>Projetos</h2>
+<div class="projects">
+    <a href="https://editor.p5js.org/PedroE777/sketches/h5Ye-r_4m" target="_blank">
+        <img src="imagens/olho.png" alt="Projeto do Olho">
+    </a>
+    <a href="https://editor.p5js.org/PedroE777/sketches/kUpzhdU5l" target="_blank">
+        <img src="imagens/quenteefrio.png" alt="Jogo Quente e Frio">
+    </a>
+    <a href="https://editor.p5js.org/PedroE777/sketches/rN4tvM466" target="_blank">
+        <img src="imagens/corrida4.png" alt="Corrida de 4 pessoas">
+    </a>
+    <a href="https://editor.p5js.org/PedroE777/sketches/KEfK9X4N3" target="_blank">
+        <img src="imagens/corrida2.png" alt="Corrida de 2 pessoas">
+    </a>
+</div>
+</section>
+        
+<section class="skills">
+    <h2>Minhas habilidades</h2>
+    <p>Eu sou bom no p5.js, onde é muito mais fácil programar na minha opinião. Também tenho habilidades com JavaScript, HTML5 e CSS3, que uso para criar sites interativos e bem estruturados. Essas linguagens me ajudam a dar vida às ideias que tenho na programação.</p>
+</section>
+
+        <section class="contact">
+            <h2>Contato</h2>
+            <div class="contact-item"><img src="https://img.icons8.com/ios-filled/50/ffffff/email.png" alt="Email">00001111589021sp@aluno.educacao.sp.gov.br</div>
+        </section>
+    </main>
+    <footer>
+        © 2025 Thiago Rodrigues. Todos os direitos reservados.
+    </footer>
+
+<!-- Accessibility Widget (início) -->
+<div id="accessibility-widget" aria-label="Acessibilidade: ajuste do tamanho do texto">
+  <div class="acc-panel" id="acc-panel" role="group" aria-label="Controles de tamanho do texto">
+    <button type="button" class="acc-ctrl" id="acc-decrease" aria-label="Diminuir tamanho do texto">A-</button>
+    <button type="button" class="acc-ctrl" id="acc-increase" aria-label="Aumentar tamanho do texto">A+</button>
+  </div>
+  <button type="button" class="acc-fab" aria-haspopup="true" aria-expanded="false" aria-controls="acc-panel" title="Ajuste de texto (A-/A+)">Acessibilidade</button>
+</div>
+<!-- Accessibility Widget (fim) -->
+
+
+<!-- Accessibility Widget (início) -->
+<script id="acc-widget-script">
+(function(){
+  var MIN=0.5, MAX=2.0, STEP=0.1, KEY='acc_font_scale_v1';
+  var TAGS='p,li,a,span,button,input,textarea,label,small,td,th,blockquote,figcaption,h1,h2,h3,h4,h5,h6';
+  var scale = 1;
+
+  function clamp(v){ return Math.min(MAX, Math.max(MIN, v)); }
+  function round2(n){ return Math.round(n*100)/100; }
+
+  function eachTextNode(cb){
+    try{
+      var nodes = document.querySelectorAll(TAGS);
+      nodes.forEach(cb);
+    }catch(e){}
+  }
+
+  function captureBase(el){
+    if (!el || el.dataset.accBaseSize) return;
+    var cs = window.getComputedStyle(el);
+    var px = parseFloat(cs.fontSize || '16');
+    if (!isNaN(px) && px>0) el.dataset.accBaseSize = String(px);
+  }
+
+  function applyScaleTo(el){
+    var base = parseFloat(el.dataset.accBaseSize || '0');
+    if (!base){
+      captureBase(el);
+      base = parseFloat(el.dataset.accBaseSize || '0');
+    }
+    if (!base) return;
+    el.style.fontSize = (round2(base * scale)) + 'px';
+  }
+
+  function applyAll(){
+    eachTextNode(function(el){
+      applyScaleTo(el);
+    });
+    var fab = document.querySelector('#accessibility-widget .acc-fab');
+    if (fab) fab.setAttribute('aria-label','Acessibilidade: ' + Math.round(scale*100) + '%');
+  }
+
+  function load(){
+    var saved = parseFloat(localStorage.getItem(KEY) || '1');
+    if (!isNaN(saved)) scale = clamp(saved); else scale = 1;
+  }
+
+  function save(){
+    localStorage.setItem(KEY, String(scale));
+  }
+
+  function init(){
+    load();
+    // Capture base sizes once
+    eachTextNode(function(el){ captureBase(el); });
+    applyAll();
+
+    // Observe DOM for late content
+    var obs = new MutationObserver(function(muts){
+      muts.forEach(function(m){
+        m.addedNodes && m.addedNodes.forEach(function(node){
+          if (node.nodeType !== 1) return;
+          if (node.matches && node.matches(TAGS)){
+            captureBase(node); applyScaleTo(node);
+          }
+          if (node.querySelectorAll){
+            node.querySelectorAll(TAGS).forEach(function(el){
+              captureBase(el); applyScaleTo(el);
+            });
+          }
+        });
+      });
+    });
+    try{ obs.observe(document.body, {childList:true, subtree:true}); }catch(e){}
+
+    var inc = document.getElementById('acc-increase');
+    var dec = document.getElementById('acc-decrease');
+    if (inc) inc.addEventListener('click', function(ev){
+      ev.preventDefault(); ev.stopPropagation();
+      scale = clamp(round2(scale + STEP)); save(); applyAll();
+    }, {passive:false});
+    if (dec) dec.addEventListener('click', function(ev){
+      ev.preventDefault(); ev.stopPropagation();
+      scale = clamp(round2(scale - STEP)); save(); applyAll();
+    }, {passive:false});
+  }
+
+  if (document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+<!-- Accessibility Widget (fim) -->
+
+
+<!-- Accessibility Widget - Toggle por clique -->
+<script>
+(function(){
+  var root = document.getElementById('accessibility-widget');
+  var fab = root ? root.querySelector('.acc-fab') : null;
+  if (root && fab){
+    fab.addEventListener('click', function(ev){
+      ev.preventDefault();
+      ev.stopPropagation();
+      root.classList.toggle('open');
+    }, {passive:false});
+  }
+})();
+</script>
+
+</body>
+</html>
